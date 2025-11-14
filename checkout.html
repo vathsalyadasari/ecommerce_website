@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout</title>
+  <link rel="stylesheet" href="styles/global.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="amazon.html" class="brand"><img src="images/amazon-logo.png" alt="logo" /></a>
+    <nav class="nav">
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      <a href="login.html" id="accountLink">Login</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Checkout</h2>
+    <form id="checkoutForm" class="card">
+      <label>Full name</label>
+      <input id="fullname" required />
+      <label>Address</label>
+      <textarea id="address" rows="3" required></textarea>
+      <label>Payment method (demo)</label>
+      <select id="paymentMethod"><option>Razorpay (demo)</option></select>
+      <button class="btn" type="submit">Place Order</button>
+    </form>
+  </main>
+  <script type="module" src="scripts/checkout.js"></script>
+</body>
+</html>

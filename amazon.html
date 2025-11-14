@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amazon Clone - Home</title>
+  <link rel="stylesheet" href="styles/global.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="amazon.html" class="brand"><img src="images/amazon-logo.png" alt="logo" /></a>
+    <input class="search" id="search" placeholder="Search products..." />
+    <nav class="nav">
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      <a href="login.html" id="accountLink">Login</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Featured products</h2>
+    <div id="products" class="grid"></div>
+  </main>
+  <script type="module" src="scripts/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+*.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Flask/Django uploads & temp
+instance/
+uploads/
+media/
+staticfiles/
+
+# SQLite DB (only ignore if you don’t want DB in repo)
+*.sqlite3
+*.db
+
+# Cache
+*.cache/
+.cache/
